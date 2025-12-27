@@ -1,0 +1,13 @@
+# SAP ADT
+.adt/
+.settings/
+.metadata/
+
+# Secrets
+*.env
+*.key
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
